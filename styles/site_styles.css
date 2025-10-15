@@ -1,0 +1,123 @@
+h1, h2, h3, h4, h5{
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+}
+
+/* Left block */
+
+.left-block{
+    background-color:white;
+}
+
+.site-logo{
+    display: block;
+    width: 90%;
+    height: auto;
+    margin-left: 5%;
+}
+
+.menu-block{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.menu-general-text{
+    font-size: large;
+}
+
+.menu-link{
+    color: black;
+    text-decoration: none;
+    font-size: large;
+}
+
+.additional-menu-information{
+    width: 90%;
+    margin-left: 5%;
+}
+
+/* Header */
+
+.header{
+    background-color: rgb(228, 225, 225);
+    display: grid;
+    place-items: center right;
+}
+
+.header-phrase{
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+/* Right block */
+
+.right-block{
+    background-color: aliceblue;
+}
+
+.right-subblock-content{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.thinker-photo, .source-photo{
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* Under header block*/
+
+.under-header{
+    background-color: rgb(220, 217, 217);
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.under-header h2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Main */
+
+.main{
+
+}
+
+.content-title{
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.main-block-content{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.content-text{
+    font-size: large;
+}
+
+.click-image{
+    width: 400px;
+    height: 250;
+    margin-left: calc(50% - 200px);
+    display: block;
+}
+
+/* Footer */
+
+.footer{
+    background-color: rgb(230, 228, 228);
+    display: grid;
+    place-items: center left;
+}
+
+.footer-phrase{
+    margin-right: 10px;
+    margin-left: 10px;
+}
